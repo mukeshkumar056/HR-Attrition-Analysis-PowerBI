@@ -2,6 +2,8 @@
 
 An interactive 4-page Power BI dashboard that analyzes employee attrition (employees leaving the company) and the factors behind it, such as overtime, age, department, job role, travel, job satisfaction and work-life balance.
 
+**LinkedIn post:** [Read the project write-up](https://lnkd.in/p/da8ymDY9)
+
 ## Dashboard Pages
 
 ### 1. Overview
